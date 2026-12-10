@@ -36,6 +36,12 @@
       "allowedVersions": "/^(?:[1-9]|10)\\.(\\d+\\.)*\\d+$/"
     },
     {
+      "matchPackageNames": [
+        "lscr.io/linuxserver/plex"
+      ],
+      "versioning": "docker"
+    },
+    {
       "versioning": "regex:^(?<compatibility>.*(\\d+\\.)?)(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)?$",
       "matchPackageNames": [
         "/^lscr.io\\/linuxserver\\//"
