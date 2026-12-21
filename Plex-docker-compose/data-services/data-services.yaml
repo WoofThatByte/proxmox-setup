@@ -118,22 +118,6 @@ services:
       timeout: 60s
       retries: 5
       start_period: 80s  
-    command:
-      [
-        'postgres',
-        '-c',
-        'shared_preload_libraries=vectors.so,vchord.so',
-        '-c',
-        'search_path="$$user", public, vectors',
-        '-c',
-        'logging_collector=on',
-        '-c',
-        'max_wal_size=2GB',
-        '-c',
-        'shared_buffers=512MB',
-        '-c',
-        'wal_compression=on',
-      ]
     shm_size: 128mb
     restart: unless-stopped
     networks:
