@@ -168,7 +168,7 @@ services:
       - REDIS_HOSTNAME=immich-redis
     volumes:
       - ${CLOUD_HDD_PATH}/immich/data/:/data
-
+      - ./cache:/cache
       - /etc/localtime:/etc/localtime:ro
     ports:
       - 2283:2283
