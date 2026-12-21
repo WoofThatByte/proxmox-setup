@@ -174,7 +174,7 @@ services:
     container_name: immich-machine-learning
     image: ghcr.io/immich-app/immich-machine-learning:v4.0.0-openvino  #HW ACCELERATION OPEN-VINO for Iris Xe 
     volumes:
-      - ${CLOUD_HDD_PATH}/immich/data/model-cache:/cache
+      - ${VOLUMES_PATH}/data-services/immich/machine-learning/model-cache:/cache
       - /dev/bus/usb:/dev/bus/usb # HW ACCELERATION OPEN-VINO #HW ACCELERATION OPEN-VINO
     ports:
       - 3003:3003
