@@ -137,7 +137,7 @@ services:
       retries: 3
 
   qbittorrent:
-    image: linuxserver/qbittorrent:5.3.1
+    image: linuxserver/qbittorrent:5.3.2
     container_name: qbittorrent
     ports:
       - 8080:8080
